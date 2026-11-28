@@ -1,0 +1,93 @@
+@import "tailwindcss";
+
+:root {
+	color-scheme: light;
+}
+
+@theme {
+	--color-burgundy: #6d2128;
+	--color-burgundy-dark: #54181e;
+	--color-burgundy-muted: #f7eaea;
+	--color-forest: #1a3d34;
+	--color-forest-muted: #e7f3ee;
+	--color-ink: #2c2c2c;
+	--color-ink-muted: #5c5c5c;
+	--width-letter: 8.5in;
+	--min-height-letter: 11in;
+	--text-resume: 10.5pt;
+	--text-resume-name: 32pt;
+	--text-resume-section: 11pt;
+	--text-resume-contact: 10pt;
+	--leading-resume: 1.45;
+	--tracking-section: 0.12em;
+	--border-width-accent: 6px;
+}
+
+@theme inline {
+	--font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+	--font-serif: var(--font-source-serif), ui-serif, Georgia, "Times New Roman",
+		serif;
+}
+
+html,
+body {
+	background: #e7e5e4;
+	color: var(--color-ink);
+}
+
+.resume-sheet {
+	width: 8.5in;
+	min-height: 11in;
+	padding: 0.5in 0.55in;
+	background: #fff;
+	color: var(--color-ink);
+	font-size: var(--text-resume);
+	box-shadow: 0 8px 30px rgb(0 0 0 / 0.08);
+	print-color-adjust: exact;
+	-webkit-print-color-adjust: exact;
+}
+
+.resume-sheet * {
+	print-color-adjust: exact;
+	-webkit-print-color-adjust: exact;
+}
+
+.resume-sections > section:nth-child(odd) {
+	--section-accent: var(--color-burgundy);
+	--section-accent-muted: var(--color-burgundy-muted);
+}
+
+.resume-sections > section:nth-child(even) {
+	--section-accent: var(--color-forest);
+	--section-accent-muted: var(--color-forest-muted);
+}
+
+.resume-sections > section h2 {
+	background-color: var(--section-accent-muted);
+	color: var(--section-accent);
+	border-left-color: var(--section-accent);
+}
+
+@page {
+	size: 8.5in 11in;
+	margin: 0.5in 0.55in;
+}
+
+@media print {
+	html,
+	body {
+		background: #fff !important;
+		color: var(--color-ink);
+	}
+
+	.resume-sheet {
+		width: 100%;
+		min-height: 0;
+		padding: 0;
+		box-shadow: none;
+	}
+
+	a[href]::after {
+		content: none !important;
+	}
+}
