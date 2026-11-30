@@ -5,6 +5,7 @@ export type {
 	EducationEntry,
 	ExperienceEntry,
 	ExternalLink,
+	Highlight,
 	PhoneContact,
 	ProjectEntry,
 	Resume,

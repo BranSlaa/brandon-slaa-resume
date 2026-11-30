@@ -18,12 +18,19 @@ export type ExternalLink = {
 
 export type PhoneContact = ExternalLink;
 
+export type Highlight =
+	| string
+	| {
+			text: string;
+			items: readonly string[];
+	  };
+
 export type ExperienceEntry = {
 	title: string;
 	organization: string;
 	location?: string;
 	dates: DateRanges;
-	highlights: readonly string[];
+	highlights: readonly Highlight[];
 };
 
 export type EducationEntry = {

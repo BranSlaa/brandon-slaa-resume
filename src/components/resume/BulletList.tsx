@@ -1,9 +1,10 @@
 import type { ReactNode } from "react";
 
 import { ContactLink } from "@/components/resume/ContactLink";
+import type { Highlight } from "@/types/resume";
 
 type BulletListProps = {
-	items: readonly string[];
+	items: readonly Highlight[];
 };
 
 const URL_PATTERN = /https?:\/\/[^\s<]+/g;
@@ -41,12 +42,34 @@ function linkify(text: string): ReactNode {
 	return nodes;
 }
 
+function HighlightBody({ item }: { item: Highlight }) {
+	if (typeof item === "string") {
+		return linkify(item);
+	}
+
+	return (
+		<>
+			{linkify(item.text)}
+			<ul className="mt-0.5 list-disc space-y-0.5 pl-5 marker:text-ink-muted">
+				{item.items.map((nested) => (
+					<li key={nested} className="pl-0.5 leading-snug">
+						{linkify(nested)}
+					</li>
+				))}
+			</ul>
+		</>
+	);
+}
+
 export function BulletList({ items }: BulletListProps) {
 	return (
 		<ul className="mt-1 list-disc space-y-0.5 pl-5 marker:text-ink-muted">
 			{items.map((item) => (
-				<li key={item} className="pl-0.5 leading-snug">
-					{linkify(item)}
+				<li
+					key={typeof item === "string" ? item : item.text}
+					className="pl-0.5 leading-snug"
+				>
+					<HighlightBody item={item} />
 				</li>
 			))}
 		</ul>

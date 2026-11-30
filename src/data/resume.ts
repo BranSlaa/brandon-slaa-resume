@@ -55,6 +55,16 @@ export const resume: Resume = {
 			"Built and launched 84+ client websites (WordPress) from concept to launch, roughly one every three weeks.",
 			"Maintained 112+ live client sites on a quarterly cycle, and managed site launches, domains, and server configuration.",
 			"Introduced a React workflow and helped ship custom applications, including a CRM, an internal intranet with built-in chat, and HIPAA-compliant medical tools.",
+			{
+				text: "Some of my favourite sites that I developed:",
+				items: [
+					"https://londonresearchandcarepartners.com/",
+					"https://vidacarbon.com/",
+					"https://runkeeper.com/cms/",
+					"https://md-lawyers.ca/",
+					"https://dbinex.vercel.app (A freelance project)",
+				],
+			},
 		],
 		},
 		{
@@ -122,7 +132,7 @@ export const resume: Resume = {
 			},
 		],
 		highlights: [
-			"Served high volumes of customers in a fast-paced environment, handling cash and POS transactions accurately",
+			"Served high volumes of customers in a fast-paced environment, handling cash and POS transactions accurately.",
 			"Was able to greet a majority of breakfast and lunch rush repeat customers by name, and build strong relationships with them.",
 			"Opened and closed the store, following food-safety standards.",
 			"Trusted with overnight baking shift, working independently to have product ready for morning rush.",

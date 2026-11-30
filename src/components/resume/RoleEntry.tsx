@@ -1,11 +1,12 @@
 import { BulletList } from "@/components/resume/BulletList";
+import type { Highlight } from "@/types/resume";
 
 type RoleEntryProps = {
 	title: string;
 	organization: string;
 	location: string;
 	dateRange: string;
-	highlights?: readonly string[];
+	highlights?: readonly Highlight[];
 };
 
 export function RoleEntry({
