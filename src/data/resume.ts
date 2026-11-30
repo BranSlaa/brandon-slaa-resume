@@ -163,7 +163,7 @@ export const resume: Resume = {
 			end: "expected graduation 2027",
 		},
 		details: [
-			"Baxter & Alma Ricard Foundation Bursary for Academic Achievement",
+			"Baxter & Alma Ricard Foundation Bursary for Academic Achievement.",
 		],
 		},
 		{
@@ -175,8 +175,8 @@ export const resume: Resume = {
 			end: { year: 2017, month: 12 },
 		},
 		details: [
-			"Dean's List for Academic Excellence",
-			"London Life Bursary for Academic Achievement",
+			"Dean's List for Academic Excellence.",
+			"London Life Bursary for Academic Achievement.",
 		],
 		},
 	],
